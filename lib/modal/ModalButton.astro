@@ -1,6 +1,6 @@
 ---
 import Button from "~ui/button/Button.astro"
-import type { ButtonSize, ButtonVariant } from "~ui/button/buttonCva"
+import type { ButtonVariant } from "~ui/button/buttonCva"
 import { classesTextGray } from "~ui/text/classesTextGray"
 import { classArr } from "~ui/utils/classArr"
 import Modal from "./Modal.astro"
@@ -10,7 +10,6 @@ interface Props {
     title?: string
     text?: string
     variant: ButtonVariant
-    size?: ButtonSize
     icon?: string
     iconRight?: string
     iconClass?: string
@@ -19,7 +18,6 @@ interface Props {
   close?: {
     text?: string
     variant?: ButtonVariant
-    size?: ButtonSize
     class?: string
     icon?: string
     iconClass?: string

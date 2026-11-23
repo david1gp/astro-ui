@@ -1,6 +1,6 @@
 ---
 import Button from "~ui/button/Button.astro"
-import { buttonVariant, type ButtonSize, type ButtonVariant } from "~ui/button/buttonCva"
+import { buttonVariant, type ButtonVariant } from "~ui/button/buttonCva"
 import { classesTextHeader } from "~ui/text/classesTextHeader"
 import { classMerge } from "~ui/utils/classMerge"
 import "./Modal.module.css"
@@ -17,7 +17,6 @@ interface Props {
   close?: {
     text?: string
     variant?: ButtonVariant
-    size?: ButtonSize
     class?: string
     icon?: string
     iconClass?: string
@@ -56,7 +55,6 @@ const closeId = `${triggerId}-close`
         id={closeId}
         icon={p.close?.icon}
         iconClass={p.close?.iconClass}
-        size={p.close?.size}
         variant={p.close?.variant ?? buttonVariant.outline}
         class={classMerge("modal-close w-full", p.close?.class)}>{p.close?.text ?? "Close"}</Button
       >

@@ -1,6 +1,6 @@
 ---
 import type { HTMLAttributes } from "astro/types"
-import { buttonCva2, buttonVariant, type ButtonSize, type ButtonVariant } from "~ui/button/buttonCva"
+import { buttonCva2, buttonVariant, type ButtonVariant } from "~ui/button/buttonCva"
 import { buttonIconCva } from "~ui/button/buttonIconCva"
 import { classesButtonClickAnimation } from "~ui/button/classesButtonClickAnimation"
 import Icon from "~ui/icon/Icon.astro"
@@ -9,7 +9,6 @@ interface Props {
   title?: string
   href: string
   variant?: ButtonVariant
-  size?: ButtonSize
   icon?: string
   iconRight?: string
   iconClass?: string
@@ -23,7 +22,6 @@ const p = Astro.props
 const hasChildren = Astro.slots.has("default")
 const classes = buttonCva2(
   p.variant ?? buttonVariant.link,
-  p.size,
   p.clickAnimation ?? classesButtonClickAnimation,
   p.class,
 )
