@@ -4,7 +4,7 @@
   "scripts": {
     "astro": "astro",
     "dev": "nice -5 astro dev",
-    "astro:check": "clear && nice -15 astro check --minimumSeverity error",
+    "astro:check": "astro sync && nice -15 bun run ./ops/astroCheck.cli.ts",
     "build": "nice -15 astro build",
     "deploy": "bash ./ops/deploy.bash",
     "upload": "bun run wrangler pages deploy ./dist --project-name=adaptive-astro-ui --commit-dirty",
@@ -21,7 +21,7 @@
   "devDependencies": {
     "@adaptive-ds/mdi": "^0.1.2",
     "@adaptive-ds/utils": "^0.7.0",
-    "@astrojs/check": "^0.9.6",
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@biomejs/biome": "^2.6.4",
     "@tailwindcss/vite": "^4.1.18",
     "@types/bun": "latest",
@@ -35,7 +35,7 @@
     "remark-toc": "^9.0.0",
     "rollup-plugin-visualizer": "^6.0.5",
     "tailwindcss": "^4.1.18",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "wrangler": "^4.65.0"
   },
   "prettier": {
