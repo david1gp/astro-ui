@@ -21,7 +21,7 @@ bun add @adaptive-ds/astro-ui
 To ensure Tailwind scans the library's source files for classes (since components are published as source without a build step), add the following `@source` directive to your project's `src/layouts/tailwind.css` (or equivalent global stylesheet):
 
 ```css
-@source '/node_modules/@adaptive-ds/astro-ui/lib/**/*.{astro,html,md,mdx,ts,tsx}';
+@source "/node_modules/@adaptive-ds/astro-ui/lib/**/*.{astro,html,md,mdx,ts,tsx}";
 ```
 
 This tells Tailwind to include classes from the library's `.astro`, `.ts`, and other relevant files in the purge process, preventing unused classes from being purged during the build. Without it, Tailwind might not detect classes used in imported components, leading to missing styles.

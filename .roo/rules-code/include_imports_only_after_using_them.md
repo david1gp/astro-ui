@@ -7,8 +7,8 @@ Example:
 
 ```typescript
 // First, write code that uses the import
-const result = someFunction();
+const result = someFunction()
 
 // Then, add the import right before usage
-import { someFunction } from './library';
+import { someFunction } from "./library"
 ```

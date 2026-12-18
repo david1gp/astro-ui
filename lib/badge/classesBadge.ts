@@ -46,12 +46,6 @@ const classesBlackWhite = classArr(
   "dark:fill-white", // dark fill
 )
 
-const classesWhiteWhite = classArr(
-  classesTextFillWhite,
-  "dark:text-white", // dark text
-  "dark:fill-white", // dark fill
-)
-
 const baseClasses = classArr(
   "size-6", // size
 )

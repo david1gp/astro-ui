@@ -2,7 +2,7 @@
 
 ## Heading 2
 
-This is some **bold** and *italic* text.
+This is some **bold** and _italic_ text.
 
 - List item 1
 - List item 2
@@ -13,9 +13,10 @@ This is some **bold** and *italic* text.
 [Link example](https://example.com)
 
 ### Code Block
+
 \`\`\`javascript
 function hello() {
-  console.log("Hello, world!")
+console.log("Hello, world!")
 }
 \`\`\`
 

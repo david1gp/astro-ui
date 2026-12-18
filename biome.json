@@ -1,36 +1,46 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
     "lineWidth": 120
-  },
-  "javascript": {
-    "formatter": {
-      "semicolons": "asNeeded"
-    }
   },
   "css": {
     "parser": {
       "tailwindDirectives": true
     }
   },
+  "javascript": {
+    "formatter": {
+      "semicolons": "asNeeded"
+    }
+  },
   "files": {
-    "includes": ["src/**", "!**/global.css"]
+    "includes": ["**"]
   },
   "linter": {
     "enabled": true,
-    "includes": ["**", "!**/global.css"],
     "rules": {
       "preset": "recommended",
+      "a11y": {
+        "useSemanticElements": "warn",
+        "noStaticElementInteractions": "warn",
+        "useKeyWithClickEvents": "warn",
+        "noLabelWithoutControl": "warn"
+      },
       "suspicious": {
         "noExplicitAny": "off",
         "noTsIgnore": "off"
       },
       "correctness": {
-        "noUnusedImports": "off",
-        "noUnusedVariables": "off",
-        "noUnusedFunctionParameters": "off"
+        "useExhaustiveDependencies": "info"
       },
       "style": {
         "noNonNullAssertion": "off",
@@ -57,5 +67,18 @@
     "parser": {
       "frontmatter": true
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["**/*.astro"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noUnusedImports": "off",
+            "noUnusedVariables": "off"
+          }
+        }
+      }
+    }
+  ]
 }

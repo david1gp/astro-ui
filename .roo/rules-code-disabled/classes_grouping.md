@@ -1,9 +1,9 @@
-
 ## classMerge and classArr
 
 - **Standardize class organization** in Astro components using `classMerge` and `classArr` utility functions
 - **Always use `classMerge`** instead of template strings
 - **Group classes** by functional category:
+
   ```tsx
   ;[
     "flex flex-col items-center justify-center", // layout
@@ -25,7 +25,6 @@
 - **Place props.class last** to enable proper override
 - Prefer `classArr` for static class lists without dynamic props
 - Use `classMerge` when dynamic class props are needed
-
 
 Incorrect Approach (String Templates):
 

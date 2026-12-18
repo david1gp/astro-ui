@@ -1,6 +1,6 @@
 ---
+import { type ButtonVariant, buttonCva2, buttonVariant } from "~ui/button/buttonCva"
 import Icon from "~ui/icon/Icon.astro"
-import { buttonVariant, type ButtonVariant, buttonCva2 } from "~ui/button/buttonCva"
 import { classArr } from "~ui/utils/classArr"
 import { setupPopoverListeners } from "./setupPopoverListeners"
 
@@ -14,10 +14,7 @@ interface Props {
 }
 
 const p = Astro.props
-const summaryClasses = buttonCva2(
-  p.variant ?? buttonVariant.link,
-  "flex flex-wrap gap-2",
-)
+const summaryClasses = buttonCva2(p.variant ?? buttonVariant.link, "flex flex-wrap gap-2")
 ---
 
 <details
