@@ -45,10 +45,6 @@ function sortStringsByLengthThenByCharactersInPlace(arr: string[]): string[] {
   return arr.sort((a, b) => a.length - b.length || a.localeCompare(b))
 }
 
-function sortStringsByLengthThenByCharacters(arr: string[]): string[] {
-  return sortStringsByLengthThenByCharactersInPlace([...arr])
-}
-
 async function formatGeneratedCodeFile(outputPath: string) {
   const cmd = `bun run biome check --write ${outputPath}`.split(" ")
   runCmdAsync(cmd)
