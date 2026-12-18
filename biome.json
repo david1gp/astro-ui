@@ -23,9 +23,7 @@
     }
   },
   "files": {
-    "includes": [
-      "**"
-    ]
+    "includes": ["**"]
   },
   "linter": {
     "enabled": true,
@@ -72,9 +70,7 @@
   },
   "overrides": [
     {
-      "includes": [
-        "**/*.astro"
-      ],
+      "includes": ["**/*.astro"],
       "linter": {
         "rules": {
           "correctness": {

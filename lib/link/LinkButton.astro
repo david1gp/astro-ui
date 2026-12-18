@@ -1,6 +1,6 @@
 ---
 import type { HTMLAttributes } from "astro/types"
-import { buttonCva2, buttonVariant, type ButtonVariant } from "~ui/button/buttonCva"
+import { type ButtonVariant, buttonCva2, buttonVariant } from "~ui/button/buttonCva"
 import { buttonIconCva } from "~ui/button/buttonIconCva"
 import { classesButtonClickAnimation } from "~ui/button/classesButtonClickAnimation"
 import Icon from "~ui/icon/Icon.astro"
@@ -20,11 +20,7 @@ interface Props {
 }
 const p = Astro.props
 const hasChildren = Astro.slots.has("default")
-const classes = buttonCva2(
-  p.variant ?? buttonVariant.link,
-  p.clickAnimation ?? classesButtonClickAnimation,
-  p.class,
-)
+const classes = buttonCva2(p.variant ?? buttonVariant.link, p.clickAnimation ?? classesButtonClickAnimation, p.class)
 ---
 
 <a href={p.href} class={classes} target={p.newTab ? "_blank" : undefined} id={p.id} title={p.title} {...p.restProps}>

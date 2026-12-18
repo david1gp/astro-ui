@@ -1,11 +1,11 @@
 ---
 import { mdiMoonWaxingCrescent } from "@adaptive-ds/mdi/mdiMoonWaxingCrescent.js"
 import { mdiWhiteBalanceSunny } from "@adaptive-ds/mdi/mdiWhiteBalanceSunny.js"
-import { buttonVariant, type ButtonVariant } from "~ui/button/buttonCva"
 import Button from "~ui/button/Button.astro"
+import { type ButtonVariant, buttonVariant } from "~ui/button/buttonCva"
 import Icon from "~ui/icon/Icon.astro"
-import { classArr } from "~ui/utils/classArr"
 import { astroElementId } from "~ui/layouts/parts/astroElementId"
+import { classArr } from "~ui/utils/classArr"
 
 /*
  * have to use "is:inline" script to run/apply theme before page render -> white flash on page reload otherwise
@@ -26,7 +26,7 @@ interface Props {
   textClass?: string
   textLightClass?: string
   textDarkClass?: string
-  includeScript?:boolean
+  includeScript?: boolean
 }
 const p = Astro.props
 const title = p.title ?? "Toggle theme"
