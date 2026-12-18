@@ -8,6 +8,7 @@
 		"src/**/*.astro"
 	],
 	"exclude": ["dist"],
+	"contentMappers": [{ "package": "@astrojs/ts-content-mapper", "extensions": [".astro"] }],
 	"compilerOptions": {
 		"module": "preserve",
 		"target": "esnext",
@@ -24,6 +25,7 @@
 		// included libraries
 		//
 		"lib": ["es2024", "dom", "dom.iterable"],
+		"types": ["bun"],
 		//
 		// my performance setting
 		//
